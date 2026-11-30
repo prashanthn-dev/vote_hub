@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+.venv314/
+venv/
+
+# Environment secrets
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+# Backup folders
+backup_before_forgot_password_*/
+backup_before_result_update_*/
+# Database backups and local data
+database/seed.sql
+database/voting_system.sql
+votehub_db.sql
+
+# Email testing files
+test_gmail.py
+test_smtp.py
+
+# Uploaded user files
+app/static/uploads/
+.env
+.env.*
+!.env.example
+app/static/images/candidates/*
